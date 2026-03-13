@@ -1,0 +1,8 @@
+DSen2-CR Quality Metrics (Output vs Ground Truth)
+==================================================
+PSNR: nan
+SSIM: nan
+SAM: 3.8517
+PSNR_Blue(B2): nan
+PSNR_Green(B3): nan
+PSNR_Red(B4): nan
